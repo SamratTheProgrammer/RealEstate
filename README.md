@@ -1,1 +1,3 @@
-Please add Project Details in this read me files
+Dear Student, 
+
+kindly create your readme.md file with proper project description and other necessary and relevant details
